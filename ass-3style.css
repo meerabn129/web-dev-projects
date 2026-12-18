@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #202124;
+    color: #e8eaed;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+header {
+    height: 60px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 20px;
+    
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+.icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transition: opacity 0.2s;
+    cursor: pointer;
+}
+
+.icon-wrapper:hover {
+    background-color: rgba(232, 234, 237, 0.08); 
+}
+
+
+.labs-icon {
+    width: 22px;
+    height: 22px;
+     color: #ffffff;
+    filter: invert(85%) sepia(5%) saturate(285%) hue-rotate(178deg) brightness(89%) contrast(85%); 
+}
+
+.profile-pic {
+    width: 32px;
+    height: 32px;
+    background: #9c1b1b;
+    border-radius: 50%;
+ 
+}
+
+main {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 4%;
+}
+
+.logo {
+    width: 272px; 
+       margin-bottom: 30px;
+}
+
+ .search-container {
+    width: 584px;
+    height: 46px;
+  background-color: #535050;
+    border: 1px solid #4e535a;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    transition: background-color 0.2s; 
+} 
+.search-container:hover {
+    background-color: #363641;
+    border-color: transparent;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.3);
+}
+
+.icons{
+      text-decoration: none;
+      color: #ffffff;
+}
+.search-input {
+    flex-grow: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+.search-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #bdc1c6;
+}
+.goxjub {
+    height: 24px;
+    width: 24px;
+    vertical-align: middle;
+     filter: invert(85%) sepia(5%) saturate(285%) hue-rotate(178deg) brightness(89%) contrast(85%); 
+}
+.tooltip-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.tooltip-text {
+    visibility: hidden;
+    background-color: #1a1b1d; 
+    color: #ffffff;
+    text-align: center;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 8px;
+    border: 1px solid #5d5f63;
+    white-space: nowrap;
+    position: absolute;
+    bottom: -45px; 
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+}
+
+.tooltip-text::after {
+    content: "";
+    position: absolute;
+    bottom: 100%; 
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: transparent transparent #2e2f31 transparent;
+}
+
+.tooltip-container:hover .tooltip-text {
+    visibility: visible;
+}
+.ai-mode{
+    background: #3c4043;
+    border: 1px solid #5f6368;
+    border-radius: 16px;
+    color: #e8eaed;
+    padding: 4px 12px;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.button-row {
+    margin-top: 30px;
+    display: flex;
+    gap: 12px;
+}
+
+.button-row button {
+    background-color: #303134;
+    border: 1px solid transparent;
+    color: #e8eaed;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.button-row button:hover {
+    border: 1px solid #5f6368;
+}
+
+.languages {
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.languages a {
+    color: #8ab4f8;
+    text-decoration: none;
+    margin-left: 2px;
+}
+.languages :hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: #171717;
+    padding: 15px 30px;
+}
+
+.footer-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer a {
+    color: #9aa0a6;
+    text-decoration: none;
+    font-size: 14px;
+    margin-right: 25px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
