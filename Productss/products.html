@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="row gy-3" id="products">
+        </div>
+    </div>
+
+    <pre id="output"></pre>
+
+
+
+
+    <script src="bootstrap.bundle.min.js"></script>
+    <script src="jquery.min.js"></script>
+
+    <script>
+        let baseURL = "https://destelayr.codesolzone.com/";
+        let endPoint = `${baseURL}/wp-json/wc/store/v1/products/?type=simple`
+
+        $(document).ready(function () {
+            $.get(endPoint, function (data, status) {
+
+                let products = data;
+                products.forEach(function (product, index) {
+                    let name = product.name;
+                    let short_desc = product.short_description;
+                    let image = product.images[0].src;
+                    let category = product.categories[0].name;
+                    let permalink = product.permalink;
+                    let $html = `<div class="col-sm-3">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="card-img card-img-top">
+                                                <img class="img-fluid" style="max-height:250px" src="${image}" alt="${product.images[0].alt}">
+                                            </div>
+                                            <div class="content">
+                                                <span class="badge text-bg-dark">${category}</span>
+                                                <h4 class="card-title">${name}</h4>
+                                                <p>${short_desc}</p>
+                                            </div>
+                                            <button class="btn btn-primary">Add To Cart</button>
+                                        </div>
+                                    </div>
+                                </div>`;
+
+                    $("#products").append($html);
+                });
+                // $("#output").text(JSON.stringify(data, null, 2));
+            })
+        })
+
+    </script>
+</body>
+
+</html>
